@@ -4,6 +4,7 @@ import Footer from './components/Footer'
 import ScrollToTop from './components/ScrollToTop'
 import HomePage from './pages/HomePage'
 import TemplatePreview from './pages/TemplatePreview'
+import TemplateEditor from './pages/TemplateEditor'
 
 function App() {
   return (
@@ -18,6 +19,7 @@ function App() {
           </>
         } />
         <Route path="/template/:id" element={<TemplatePreview />} />
+        <Route path="/template/:id/edit" element={<TemplateEditor />} />
       </Routes>
     </>
   )

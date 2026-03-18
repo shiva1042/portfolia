@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion'
 import { Link } from 'react-router-dom'
-import { FiArrowRight, FiEye } from 'react-icons/fi'
+import { FiArrowRight, FiEye, FiEdit3 } from 'react-icons/fi'
 import { useTheme } from '../context/ThemeContext'
 
 export default function TemplateCard({ template, index }) {
@@ -89,30 +89,56 @@ export default function TemplateCard({ template, index }) {
             </span>
           ))}
         </div>
-        <Link to={`/template/${template.id}`}
-          style={{
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'center',
-            gap: '8px',
-            padding: '12px 24px',
-            borderRadius: '12px',
-            background: `linear-gradient(135deg, ${template.accent}, ${template.accent}dd)`,
-            color: '#fff',
-            fontWeight: 600,
-            fontSize: '14px',
-            transition: 'all 0.3s ease',
-          }}
-          onMouseEnter={e => {
-            e.currentTarget.style.transform = 'translateY(-2px)'
-            e.currentTarget.style.boxShadow = `0 8px 25px ${template.accent}44`
-          }}
-          onMouseLeave={e => {
-            e.currentTarget.style.transform = 'translateY(0)'
-            e.currentTarget.style.boxShadow = 'none'
-          }}>
-          <FiEye /> Preview Template <FiArrowRight />
-        </Link>
+        <div style={{ display: 'flex', gap: '8px' }}>
+          <Link to={`/template/${template.id}`}
+            style={{
+              flex: 1,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              gap: '6px',
+              padding: '12px 16px',
+              borderRadius: '12px',
+              background: darkMode ? 'rgba(255,255,255,0.08)' : 'rgba(0,0,0,0.05)',
+              color: darkMode ? 'rgba(255,255,255,0.8)' : '#555',
+              fontWeight: 600,
+              fontSize: '13px',
+              transition: 'all 0.3s ease',
+            }}
+            onMouseEnter={e => {
+              e.currentTarget.style.background = darkMode ? 'rgba(255,255,255,0.12)' : 'rgba(0,0,0,0.08)'
+            }}
+            onMouseLeave={e => {
+              e.currentTarget.style.background = darkMode ? 'rgba(255,255,255,0.08)' : 'rgba(0,0,0,0.05)'
+            }}>
+            <FiEye size={14} /> Preview
+          </Link>
+          <Link to={`/template/${template.id}/edit`}
+            style={{
+              flex: 1,
+              display: 'flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              gap: '6px',
+              padding: '12px 16px',
+              borderRadius: '12px',
+              background: `linear-gradient(135deg, ${template.accent}, ${template.accent}dd)`,
+              color: '#fff',
+              fontWeight: 600,
+              fontSize: '13px',
+              transition: 'all 0.3s ease',
+            }}
+            onMouseEnter={e => {
+              e.currentTarget.style.transform = 'translateY(-2px)'
+              e.currentTarget.style.boxShadow = `0 8px 25px ${template.accent}44`
+            }}
+            onMouseLeave={e => {
+              e.currentTarget.style.transform = 'translateY(0)'
+              e.currentTarget.style.boxShadow = 'none'
+            }}>
+            <FiEdit3 size={14} /> Use & Edit
+          </Link>
+        </div>
       </div>
     </motion.div>
   )

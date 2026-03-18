@@ -21,7 +21,7 @@ export default function HomePage() {
   })
 
   const features = [
-    { icon: <FiLayout size={28} />, title: 'Beautiful Templates', desc: '10+ stunning portfolio templates for every occasion and profession' },
+    { icon: <FiLayout size={28} />, title: 'Beautiful Templates', desc: '66+ stunning portfolio templates for every occasion and profession' },
     { icon: <FiSmartphone size={28} />, title: 'Fully Responsive', desc: 'Perfect on every device - desktop, tablet, and mobile' },
     { icon: <FiZap size={28} />, title: 'Lightning Fast', desc: 'Built with React & Vite for blazing fast performance' },
     { icon: <FiImage size={28} />, title: 'Photo Galleries', desc: 'Stunning photo galleries with lightbox and masonry layouts' },
@@ -30,10 +30,10 @@ export default function HomePage() {
   ]
 
   const stats = [
-    { value: 10, suffix: '+', label: 'Templates' },
-    { value: 100, suffix: '+', label: 'Components' },
-    { value: 50, suffix: '+', label: 'Animations' },
-    { value: 10, suffix: 'K+', label: 'Lines of Code' },
+    { value: 66, suffix: '+', label: 'Templates' },
+    { value: 500, suffix: '+', label: 'Components' },
+    { value: 300, suffix: '+', label: 'Animations' },
+    { value: 60, suffix: 'K+', label: 'Lines of Code' },
   ]
 
   const bg = darkMode ? '#0a0a15' : '#fff'
@@ -91,7 +91,7 @@ export default function HomePage() {
               marginBottom: '32px',
             }}
           >
-            <FiStar /> 10+ Beautiful Templates Available
+            <FiStar /> 66+ Beautiful Templates Available
           </motion.div>
 
           <h1 style={{
